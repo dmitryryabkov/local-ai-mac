@@ -4,6 +4,7 @@ This is a comprehensive guide on how to run AI models and coding agents locally 
 You’ll need a decent amount of RAM for this to work. Around 32GB is where things start getting interesting. I’m currently running 30B-class models with the same 128K context window as OpenAI Codex on an M3 MacBook Pro with 36GB of RAM — all locally.
 
 > ⚠️ This guide assumes familiarity with LLM concepts, inference engines, and basic system configuration. It is a good starting point for anyone who is building local AI systems or is experimenting with agent workflows.
+There is also an [agentic skill](https://github.com/aroussina/local-ai-installer) automating most steps from this guide.
 
 ## Why?
 Because it works — and surprisingly well. But more importantly: there are cost and privacy benefits of running AI locally.
